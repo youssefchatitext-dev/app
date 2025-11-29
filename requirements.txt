@@ -1,5 +1,6 @@
-streamlit
-scikit-learn==1.4.2
 pandas
-numpy
 imbalanced-learn
+streamlit==1.51.0
+scikit-learn>=1.5.2
+numpy>=2.0.0
+scipy>=1.11.0
